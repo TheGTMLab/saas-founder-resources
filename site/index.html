@@ -1,87 +1,223 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mission Kit — SaaS Founder Resource Hub</title>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SaaS Founder &amp; Sales Leader Resource Hub | The GTM Lab</title>
+<meta name="description" content="61 free resources for SaaS founders: funding and grants, investor databases, SAFEs, pitch decks, valuation tools, GTM metrics and ICP guides.">
+<link rel="canonical" href="https://saas-founder-resources.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The GTM Lab">
+<meta property="og:title" content="SaaS Founder &amp; Sales Leader Resource Hub">
+<meta property="og:description" content="61 free resources for SaaS founders: funding and grants, investor databases, SAFEs, pitch decks, valuation tools, GTM metrics and ICP guides.">
+<meta property="og:url" content="https://saas-founder-resources.pages.dev/">
+<meta property="og:image" content="https://saas-founder-resources.pages.dev/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SaaS Founder &amp; Sales Leader Resource Hub">
+<meta name="twitter:description" content="61 free resources for SaaS founders: funding and grants, investor databases, SAFEs, pitch decks, valuation tools, GTM metrics and ICP guides.">
+<meta name="twitter:image" content="https://saas-founder-resources.pages.dev/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b16'/%3E%3Ccircle cx='32' cy='32' r='21' fill='%23ece8df' stroke='%23aab0c2' stroke-width='3'/%3E%3Cellipse cx='32' cy='34' rx='14' ry='11' fill='%230b1124'/%3E%3Cpath d='M23 30q4-5 10-4' stroke='%23f0a35e' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#070b16;--ink:#ece8df;--mute:#8d93a6;--acc:#f0a35e;--line:#1f2740}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#14203f 0,var(--bg) 60%);color:var(--ink);font:16px/1.5 ui-sans-serif,system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#14203f 0,var(--bg) 60%);color:var(--ink);font:15px/1.6 'JetBrains Mono',ui-monospace,monospace;min-height:100vh;overflow-x:hidden}
 #stars{position:fixed;inset:0;z-index:0;pointer-events:none}
-main{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:56px 20px 80px}
-.mono{font-family:ui-monospace,Menlo,monospace;letter-spacing:.22em;text-transform:uppercase;font-size:11px;color:var(--mute)}
+.top{position:relative;z-index:2;max-width:1000px;margin:0 auto;padding:22px 20px 0;display:flex;align-items:center;justify-content:flex-end}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-family:'IBM Plex Sans',system-ui,sans-serif;font-weight:500;letter-spacing:.16em;text-transform:uppercase;font-size:12px}
+.logo svg{width:30px;height:30px}
+.pill{background:none;border:1px solid var(--line);color:var(--mute);border-radius:20px;padding:5px 14px;cursor:pointer;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.pill:hover,.pill[aria-pressed=true]{border-color:var(--acc);color:var(--ink)}
+main{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:30px 20px 80px}
+.mono{font-family:'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;font-size:11px;color:var(--mute)}
+h1,h2,h3{font-family:'IBM Plex Sans',system-ui,sans-serif}
 h1{font-weight:300;font-size:clamp(32px,6vw,56px);margin:10px 0 6px;letter-spacing:.02em}
-.sub{color:var(--mute);max-width:520px}
-.ring{display:flex;align-items:center;gap:14px;margin:28px 0 36px}
-.ring svg{width:54px;height:54px;transform:rotate(-90deg)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
-.cap{position:relative;aspect-ratio:3/4;border:1px solid var(--line);border-radius:110px 110px 18px 18px;background:linear-gradient(160deg,#121a33,#0a0f20);cursor:pointer;padding:96px 18px 18px;text-align:center;transition:transform .6s cubic-bezier(.2,.7,.2,1),border-color .6s;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
-.cap:hover,.cap:focus-visible{transform:translateY(-8px);border-color:var(--acc);outline:none}
-.cap .win{position:absolute;top:26px;width:54px;height:54px;border-radius:50%;border:1px solid var(--acc);box-shadow:inset 0 0 18px #f0a35e33}
-.cap h3{font-weight:400;margin:6px 0 4px;font-size:20px}.cap p{margin:0;color:var(--mute);font-size:13px}
-.cap .prog{margin-top:auto;width:60%;height:2px;background:var(--line)}.cap .prog i{display:block;height:100%;background:var(--acc);width:0;transition:width 1s}
+.ring{display:flex;align-items:center;gap:14px;margin:26px 0 22px;min-height:150px}
+.ring svg.pr{width:54px;height:54px;transform:rotate(-90deg)}
+.astro{margin-left:auto;width:180px;animation:drift 11s ease-in-out infinite}
+.astro svg{width:100%;height:auto;filter:drop-shadow(0 14px 14px #000a)}
+@keyframes drift{0%,100%{transform:translate(0,0) rotate(-6deg)}50%{transform:translate(-10px,-12px) rotate(5deg)}}
+.sbox{margin:0 0 26px;position:relative}.sbox>svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:36px;height:36px;filter:drop-shadow(0 2px 3px #0008);pointer-events:none}
+.sbox input{width:100%;-webkit-appearance:none;appearance:none;background:#16224a;border:2px solid #4a5e9e;border-radius:30px;padding:14px 20px 14px 62px;color:var(--ink);font:inherit;font-size:16px;outline:none}
+.sbox input::placeholder{color:#b4bcd6;opacity:1}.sbox input:focus{border-color:var(--acc)}
+#sr{display:none;flex-direction:column;gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px}
+.cap{cursor:pointer;text-align:center;padding:8px 6px 14px;outline:none}
+.pod{display:grid;place-items:center;height:236px}
+.pod svg{width:128px;height:auto;filter:drop-shadow(0 20px 16px #000c);transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .8s;animation:float 8s ease-in-out infinite}
+.cap:nth-child(2n) .pod svg{animation-delay:-2.5s}.cap:nth-child(3n) .pod svg{animation-delay:-5s}
+.cap:hover .pod svg,.cap:focus-visible .pod svg{transform:translateY(-8px) rotate(-1.5deg);filter:drop-shadow(0 26px 18px #000c) drop-shadow(0 0 14px #f0a35e55)}
+.cap h3{font-weight:400;margin:10px 0 2px;font-size:20px}.cap p{margin:0;color:var(--mute);font-size:12px}
+.cap .prog{margin:10px auto 0;width:50%;height:2px;background:var(--line)}.cap .prog i{display:block;height:100%;background:var(--acc);width:0;transition:width 1s}
+.wn{fill:#0b1124;transition:fill 1.2s}.cap.done .wn{fill:#f0a35e}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -7px}}
 #ov{position:fixed;inset:0;z-index:5;background:#050810ee;backdrop-filter:blur(6px);display:none;overflow:auto;padding:30px 20px 80px}
 #ov.on{display:block}
-.close{position:fixed;top:16px;right:20px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:6px 14px;cursor:pointer}
+.close{position:fixed;top:16px;right:20px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:6px 14px;cursor:pointer;font-family:inherit}
 .wrap{max-width:760px;margin:40px auto}
-.seal{position:relative;height:64px;border:1px solid var(--acc);border-radius:32px;overflow:hidden;touch-action:none;cursor:grab;background:#0d1530;user-select:none}
-.seal .fill{position:absolute;inset:0;width:0;background:linear-gradient(90deg,#f0a35e44,#f0a35e11)}
-.seal .knob{position:absolute;top:8px;left:8px;width:48px;height:48px;border-radius:50%;background:var(--acc);display:grid;place-items:center;color:#07101f;font-size:20px}
-.seal span{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:12px;letter-spacing:.2em;text-transform:uppercase;pointer-events:none}
+#hatch{width:220px;margin:34px auto 0;text-align:center;cursor:pointer;user-select:none;touch-action:none;outline:none}
+#hatch svg{width:220px;height:220px;filter:drop-shadow(0 18px 18px #000c)}
+#wheel{transform-box:fill-box;transform-origin:center}
+#hatch:focus-visible svg{filter:drop-shadow(0 0 12px #f0a35e)}
+#hatch.opening svg{animation:hatch .9s ease-in forwards}
+@keyframes hatch{to{transform:scale(1.3);opacity:0;filter:blur(8px)}}
 .list{display:none;margin-top:26px;gap:12px;flex-direction:column}.list.on{display:flex}
-.card{border:1px solid var(--line);border-radius:14px;padding:14px 18px;background:#0c1226;opacity:0;transform:translateY(18px);animation:in .7s cubic-bezier(.2,.7,.2,1) forwards;display:block;color:inherit;text-decoration:none}
+.card{border:1px solid var(--line);border-radius:14px;padding:14px 18px;background:#0c1226;display:block;color:inherit;text-decoration:none;opacity:0;animation:in2 .8s cubic-bezier(.2,.7,.2,1) forwards}
+.card.r{animation:none;opacity:1}
 a.card:hover{border-color:var(--acc)}
 .card b{font-weight:500}.card small{display:block;color:var(--mute)}
-.tag{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);color:var(--mute);border-radius:10px;padding:1px 8px;margin:6px 6px 0 0}
+.tag{display:inline-block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--line);color:var(--mute);border-radius:10px;padding:1px 8px;margin:6px 6px 0 0;font-family:'IBM Plex Sans',system-ui,sans-serif}
 .star{color:var(--acc)}
-@keyframes in{to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
-footer{margin-top:60px;text-align:center}
-.starline{margin-top:10px;padding:18px;border:1px dashed var(--acc);border-radius:14px;text-align:center;opacity:0;animation:in .7s forwards}
-.starbtn{display:inline-block;margin-top:10px;background:var(--acc);color:#07101f;padding:8px 18px;border-radius:20px;text-decoration:none;font-weight:600;font-size:14px}
+@keyframes in2{from{opacity:0;transform:translateY(26px) scale(.98);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+.starline{margin-top:10px;padding:18px;border:1px dashed var(--acc);border-radius:14px;text-align:center;opacity:0;animation:in2 .8s .2s forwards}
+.bl{margin-top:14px;font-size:12px;color:var(--mute);text-align:center}.bl a{color:var(--ink)}
+.starbtn{display:inline-block;margin-top:10px;background:var(--acc);color:#07101f;padding:8px 18px;border-radius:20px;text-decoration:none;font-weight:600;font-size:14px;border:0;cursor:pointer;font-family:inherit}
+.starbtn.ghost{background:none;color:var(--ink);border:1px solid var(--acc)}
 .starbtn:hover{filter:brightness(1.1)}
-#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;z-index:9;background:#0d1530;border:1px solid var(--acc);border-radius:16px;padding:14px 18px;max-width:92vw;text-align:center;transition:.6s;pointer-events:none}
+.em{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+.em input{background:#0c1226;border:1px solid var(--line);border-radius:20px;padding:8px 14px;color:var(--ink);font:inherit;min-width:200px}
+.em .starbtn{margin-top:0}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;z-index:9;background:#0d1530;border:1px solid var(--acc);border-radius:16px;padding:16px 20px;max-width:92vw;width:520px;text-align:center;transition:.6s;pointer-events:none}
 #toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
-#toast button{background:none;border:0;color:var(--mute);cursor:pointer;margin-left:8px;font-size:13px}
-</style></head><body><canvas id="stars"></canvas>
+#toast .x{background:none;border:0;color:var(--mute);cursor:pointer;margin-top:8px;font:inherit;font-size:12px;display:block;margin-inline:auto}
+#pm{position:fixed;inset:0;z-index:12;background:#050810dd;backdrop-filter:blur(6px);display:none;place-items:center;padding:20px}
+#pm.on{display:grid}
+.pbox{max-width:480px;background:#0c1226;border:1px solid var(--acc);border-radius:20px;padding:34px 28px;text-align:center}
+.pbox h2{font-weight:300;font-size:30px;margin:0 0 8px}.pbox p{color:var(--mute);margin:0 0 12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+footer{margin-top:60px;text-align:center}
+footer .bl{margin-top:16px}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}}
+</style></head><body>
+<canvas id="stars"></canvas>
+<svg width="0" height="0" style="position:absolute"><defs>
+<linearGradient id="metal" x1="0" x2="1"><stop offset="0" stop-color="#262c40"/><stop offset=".28" stop-color="#d9dce4"/><stop offset=".5" stop-color="#9aa1b4"/><stop offset=".78" stop-color="#4a5167"/><stop offset="1" stop-color="#171b2b"/></linearGradient>
+<linearGradient id="shield" x1="0" x2="1"><stop offset="0" stop-color="#1a1410"/><stop offset=".4" stop-color="#4a3a2e"/><stop offset="1" stop-color="#120e0b"/></linearGradient>
+<radialGradient id="metal2" cx=".35" cy=".3" r="1"><stop offset="0" stop-color="#d9dce4"/><stop offset=".5" stop-color="#7a8196"/><stop offset="1" stop-color="#1c2135"/></radialGradient>
+</defs></svg>
+<header class="top">
+
+<button class="pill" id="snd" aria-pressed="false">Sound off</button>
+</header>
 <main>
-<div class="mono">Mission Kit · 61 free resources</div>
 <h1>SaaS Founder &amp; Sales Leader<br>Resource Hub</h1>
-<p class="sub">Eight sealed capsules. Breathe. Open one at a time.</p>
-<div class="ring"><svg viewBox="0 0 54 54"><circle cx="27" cy="27" r="22" fill="none" stroke="#1f2740" stroke-width="2"/><circle id="rc" cx="27" cy="27" r="22" fill="none" stroke="#f0a35e" stroke-width="2" stroke-dasharray="138.2" stroke-dashoffset="138.2" stroke-linecap="round" style="transition:stroke-dashoffset 1s"/></svg><div><div class="mono">Flight log</div><div id="rt">0 of 61 collected</div></div></div>
+<div class="sbox"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><radialGradient id="hs" cx=".32" cy=".26" r=".95"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#d9dde8"/><stop offset="1" stop-color="#7f88a4"/></radialGradient><radialGradient id="hg" cx=".3" cy=".25" r=".95"><stop offset="0" stop-color="#fff1c4"/><stop offset=".5" stop-color="#e0a53a"/><stop offset="1" stop-color="#5e350b"/></radialGradient><linearGradient id="hc" x1="0" x2="1"><stop offset="0" stop-color="#7f88a4"/><stop offset=".5" stop-color="#c3c9da"/><stop offset="1" stop-color="#6a7390"/></linearGradient><clipPath id="hv"><ellipse cx="35" cy="31" rx="17" ry="14"/></clipPath></defs><ellipse cx="32" cy="55" rx="19" ry="6" fill="url(#hc)" stroke="#5c6580"/><rect x="5" y="26" width="7" height="13" rx="3.5" fill="#8f98b2" stroke="#5c6580"/><circle cx="32" cy="30" r="25" fill="url(#hs)" stroke="#5c6580" stroke-width="1.5"/><ellipse cx="35" cy="31" rx="17" ry="14" fill="url(#hg)" stroke="#3b2a10" stroke-width="2.5"/><g clip-path="url(#hv)"><ellipse cx="35" cy="46" rx="22" ry="9" fill="#3f6fd0" fill-opacity=".6"/></g><path d="M23 26Q28 17 41 18" stroke="#fff" stroke-opacity=".85" stroke-width="3.2" fill="none" stroke-linecap="round"/><ellipse cx="22" cy="12" rx="8" ry="3.5" fill="#fff" fill-opacity=".6"/></svg><input id="sq" type="search" placeholder="Search all 61 resources" aria-label="Search resources"></div>
+<div class="ring">
+<svg class="pr" viewBox="0 0 54 54"><circle cx="27" cy="27" r="22" fill="none" stroke="#1f2740" stroke-width="2"/><circle id="rc" cx="27" cy="27" r="22" fill="none" stroke="#f0a35e" stroke-width="2" stroke-dasharray="138.2" stroke-dashoffset="138.2" stroke-linecap="round" style="transition:stroke-dashoffset 1s"/></svg>
+<div><div class="mono">Flight log</div><div id="rt">0 of 61 collected</div><button class="starbtn" id="shb" style="display:none">Share this kit</button></div>
+<div class="astro" aria-hidden="true"><svg viewBox="0 0 190 172"><defs><mask id="pf"><rect x="40" y="6" width="140" height="160" fill="#fff"/><g fill="#000"><circle cx="45" cy="6" r="3.2"/><circle cx="45" cy="166" r="3.2"/><circle cx="55" cy="6" r="3.2"/><circle cx="55" cy="166" r="3.2"/><circle cx="65" cy="6" r="3.2"/><circle cx="65" cy="166" r="3.2"/><circle cx="75" cy="6" r="3.2"/><circle cx="75" cy="166" r="3.2"/><circle cx="85" cy="6" r="3.2"/><circle cx="85" cy="166" r="3.2"/><circle cx="95" cy="6" r="3.2"/><circle cx="95" cy="166" r="3.2"/><circle cx="105" cy="6" r="3.2"/><circle cx="105" cy="166" r="3.2"/><circle cx="115" cy="6" r="3.2"/><circle cx="115" cy="166" r="3.2"/><circle cx="125" cy="6" r="3.2"/><circle cx="125" cy="166" r="3.2"/><circle cx="135" cy="6" r="3.2"/><circle cx="135" cy="166" r="3.2"/><circle cx="145" cy="6" r="3.2"/><circle cx="145" cy="166" r="3.2"/><circle cx="155" cy="6" r="3.2"/><circle cx="155" cy="166" r="3.2"/><circle cx="165" cy="6" r="3.2"/><circle cx="165" cy="166" r="3.2"/><circle cx="175" cy="6" r="3.2"/><circle cx="175" cy="166" r="3.2"/><circle cx="40" cy="16" r="3.2"/><circle cx="180" cy="16" r="3.2"/><circle cx="40" cy="26" r="3.2"/><circle cx="180" cy="26" r="3.2"/><circle cx="40" cy="36" r="3.2"/><circle cx="180" cy="36" r="3.2"/><circle cx="40" cy="46" r="3.2"/><circle cx="180" cy="46" r="3.2"/><circle cx="40" cy="56" r="3.2"/><circle cx="180" cy="56" r="3.2"/><circle cx="40" cy="66" r="3.2"/><circle cx="180" cy="66" r="3.2"/><circle cx="40" cy="76" r="3.2"/><circle cx="180" cy="76" r="3.2"/><circle cx="40" cy="86" r="3.2"/><circle cx="180" cy="86" r="3.2"/><circle cx="40" cy="96" r="3.2"/><circle cx="180" cy="96" r="3.2"/><circle cx="40" cy="106" r="3.2"/><circle cx="180" cy="106" r="3.2"/><circle cx="40" cy="116" r="3.2"/><circle cx="180" cy="116" r="3.2"/><circle cx="40" cy="126" r="3.2"/><circle cx="180" cy="126" r="3.2"/><circle cx="40" cy="136" r="3.2"/><circle cx="180" cy="136" r="3.2"/><circle cx="40" cy="146" r="3.2"/><circle cx="180" cy="146" r="3.2"/><circle cx="40" cy="156" r="3.2"/><circle cx="180" cy="156" r="3.2"/></g></mask><clipPath id="pc"><rect width="124" height="144" rx="2"/></clipPath><radialGradient id="vg" cx=".5" cy=".38" r=".8"><stop offset="0" stop-color="#d9985c"/><stop offset=".35" stop-color="#8a4a33"/><stop offset=".7" stop-color="#2a1a30"/><stop offset="1" stop-color="#0b0f22"/></radialGradient><linearGradient id="su" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#e4e7ef"/><stop offset="1" stop-color="#9aa2bb"/></linearGradient><radialGradient id="sh" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#dfe3ee"/><stop offset="1" stop-color="#8f98b2"/></radialGradient><radialGradient id="gv" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#fff1c4"/><stop offset=".5" stop-color="#e0a53a"/><stop offset="1" stop-color="#6b3f0f"/></radialGradient><radialGradient id="pl" cx=".4" cy=".3" r=".9"><stop offset="0" stop-color="#6fa4ff"/><stop offset=".6" stop-color="#27438f"/><stop offset="1" stop-color="#0d1533"/></radialGradient><clipPath id="vc"><ellipse cx="62" cy="43" rx="19" ry="16"/></clipPath><radialGradient id="vig" cx=".5" cy=".42" r=".75"><stop offset=".6" stop-color="#2a1a30" stop-opacity="0"/><stop offset="1" stop-color="#2a1a30" stop-opacity=".6"/></radialGradient></defs><g transform="rotate(-3 110 90)"><rect x="40" y="6" width="140" height="160" fill="#f3efe4" mask="url(#pf)"/><g transform="translate(48 14)" clip-path="url(#pc)"><rect width="124" height="144" fill="url(#vg)"/><circle cx="30" cy="205" r="88" fill="url(#pl)"/><circle cx="30" cy="205" r="88" fill="none" stroke="#8fc0ff" stroke-opacity=".55" stroke-width="2"/><g fill="#fff" fill-opacity=".85"><circle cx="14" cy="16" r="1"/><circle cx="30" cy="30" r="0.8"/><circle cx="100" cy="14" r="1.1"/><circle cx="112" cy="30" r="0.8"/><circle cx="10" cy="70" r="0.9"/><circle cx="116" cy="92" r="0.9"/><circle cx="20" cy="112" r="0.8"/><circle cx="104" cy="120" r="1"/><circle cx="76" cy="10" r="0.7"/><circle cx="48" cy="22" r="0.7"/></g><rect x="30" y="64" width="64" height="48" rx="9" fill="#b9bfd0" stroke="#8089a3"/><rect x="44" y="106" width="15" height="28" rx="7" fill="url(#su)" stroke="#a0a8c0" transform="rotate(8 51 110)"/><rect x="65" y="106" width="15" height="28" rx="7" fill="url(#su)" stroke="#a0a8c0" transform="rotate(-14 72 110)"/><rect x="43" y="128" width="17" height="9" rx="4" fill="#59627f" transform="rotate(8 51 110)"/><rect x="64" y="128" width="17" height="9" rx="4" fill="#59627f" transform="rotate(-14 72 110)"/><rect x="28" y="70" width="14" height="30" rx="7" fill="url(#su)" stroke="#a0a8c0" transform="rotate(50 36 74)"/><circle cx="16" cy="90" r="7" fill="#e6e9f2" stroke="#a0a8c0"/><rect x="82" y="70" width="14" height="30" rx="7" fill="url(#su)" stroke="#a0a8c0" transform="rotate(-140 88 74)"/><circle cx="104" cy="52" r="7" fill="#e6e9f2" stroke="#a0a8c0"/><rect x="40" y="68" width="44" height="46" rx="14" fill="url(#su)" stroke="#a0a8c0"/><rect x="50" y="82" width="24" height="14" rx="3" fill="#2a3350"/><circle cx="56" cy="89" r="2" fill="#f0a35e"/><circle cx="62" cy="89" r="2" fill="#d9534f"/><circle cx="68" cy="89" r="2" fill="#5a8bff"/><circle cx="40" cy="74" r="4" fill="#2d58b4"/><ellipse cx="62" cy="67" rx="20" ry="6" fill="#9aa3bd"/><circle cx="62" cy="42" r="26" fill="url(#sh)" stroke="#a0a8c0"/><rect x="33" y="37" width="6" height="12" rx="3" fill="#8f98b2"/><rect x="85" y="37" width="6" height="12" rx="3" fill="#8f98b2"/><ellipse cx="62" cy="43" rx="19" ry="16" fill="url(#gv)" stroke="#3b2a10" stroke-width="2"/><g clip-path="url(#vc)"><ellipse cx="62" cy="58" rx="24" ry="10" fill="#3f6fd0" fill-opacity=".6"/><circle cx="70" cy="38" r="1" fill="#fff"/><circle cx="56" cy="34" r=".8" fill="#fff"/></g><path d="M48 37Q54 28 67 29" stroke="#fff" stroke-opacity=".8" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="52" cy="22" rx="9" ry="4" fill="#fff" fill-opacity=".5"/><image href="/astronaut.jpeg" width="124" height="144" preserveAspectRatio="xMidYMid slice"/><rect width="124" height="144" fill="url(#vig)"/></g><g fill="none" stroke="#f1e6cc" stroke-opacity=".5" stroke-width="1.2"><path d="M56 28q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0" /><path d="M56 36q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0" /><path d="M56 44q5 -4 10 0t10 0t10 0t10 0t10 0t10 0t10 0" /></g><g fill="none" stroke="#f1e6cc" stroke-opacity=".85"><circle cx="146" cy="36" r="18" stroke-width="1.6"/><circle cx="146" cy="36" r="14" stroke-width=".7"/></g><text x="146" y="35" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="5" font-weight="600" letter-spacing=".6" fill="#f1e6cc">THE GTM LAB</text><text x="146" y="43" text-anchor="middle" font-family="IBM Plex Sans,sans-serif" font-size="4.2" fill="#f1e6cc" fill-opacity=".85">FIRST CLASS</text></g></svg></div>
+</div>
+
+<div id="sr"></div>
 <div class="grid" id="grid"></div>
-<footer><div class="mono">Keep going. One capsule at a time.</div><a class="starbtn" href="https://github.com/TheGTMLab/saas-founder-resources" target="_blank" rel="noopener">★ Star this repo on GitHub</a></footer>
+<footer><a class="starbtn" id="fstar" target="_blank" rel="noopener">&#9733; Star this repo on GitHub</a><div class="bl" id="fbl"></div></footer>
 </main>
 <div id="ov"><button class="close" id="cl">Close</button><div class="wrap"><div class="mono" id="ovk"></div><h1 id="ovt" style="font-size:36px"></h1>
-<div class="seal" id="seal"><div class="fill"></div><div class="knob">›</div><span>Drag to break the seal</span></div><div class="list" id="list"></div></div></div>
+<div id="hatch" role="button" tabindex="0" aria-label="Press and hold to open the hatch"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="94" fill="url(#metal2)" stroke="#2a3250" stroke-width="2"/><circle cx="100" cy="100" r="80" fill="none" stroke="#1f2740" stroke-width="4"/><circle id="pr" cx="100" cy="100" r="80" fill="none" stroke="#f0a35e" stroke-width="4" stroke-linecap="round" stroke-dasharray="502.65" stroke-dashoffset="502.65" transform="rotate(-90 100 100)"/><g id="wheel"><circle cx="100" cy="100" r="56" fill="#0d1328" stroke="#8d93a6" stroke-width="4"/><g stroke="#aab0c2" stroke-width="6" stroke-linecap="round"><line x1="100" y1="100" x2="100" y2="50"/><line x1="100" y1="100" x2="143" y2="125"/><line x1="100" y1="100" x2="57" y2="125"/></g><circle cx="100" cy="100" r="12" fill="#f0a35e"/></g></svg><div class="mono">Press and hold to open the hatch</div></div>
+<div class="list" id="list"></div></div></div>
 <div id="toast"></div>
-<script src="resources.js"></script>
+<div id="pm"><div class="pbox" id="pbox"></div></div>
+<script src="/resources.js"></script>
 <script>
+const CFG={"repo": "https://github.com/TheGTMLab/saas-founder-resources", "siteUrl": "https://saas-founder-resources.pages.dev", "brandUrl": "https://thegtmlab.io", "emailUrl": "", "ref": "thegtmlab"};
 const TOTAL=RESOURCES.reduce((a,c)=>a+c.items.length,0);
 let opened=JSON.parse(localStorage.getItem('mk_opened')||'[]');
 const $=id=>document.getElementById(id);
-function refresh(){let n=0;RESOURCES.forEach(c=>{if(opened.includes(c.id))n+=c.items.length;const p=document.querySelector('[data-p="'+c.id+'"]');if(p)p.style.width=opened.includes(c.id)?'100%':'0'});
-$('rt').textContent=n+' of '+TOTAL+' collected';$('rc').style.strokeDashoffset=138.2*(1-n/TOTAL)}
-RESOURCES.forEach(c=>{const d=document.createElement('div');d.className='cap';d.tabIndex=0;d.setAttribute('role','button');
-d.innerHTML='<div class="win"></div><div class="mono">Capsule '+String(c.id).padStart(2,'0')+'</div><h3>'+c.mission+'</h3><p>'+c.title+'<br>'+c.items.length+' resources</p><div class="prog"><i data-p="'+c.id+'"></i></div>';
-d.onclick=()=>openCap(c);d.onkeydown=e=>{if(e.key==='Enter'||e.key===' ')openCap(c)};$('grid').appendChild(d)});
-const esc=s=>s.replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-const REPO='https://github.com/TheGTMLab/saas-founder-resources';
-function starLine(){const d=document.createElement('div');d.className='starline';d.style.animationDelay='0.2s';
-d.innerHTML='Found this useful? A star helps other founders find it.<br><a class="starbtn" href="'+REPO+'" target="_blank" rel="noopener">★ Star on GitHub</a>';return d}
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const enc=encodeURIComponent;
+function ext(u){try{const x=new URL(u);x.searchParams.set('ref',CFG.ref);return x.toString()}catch(e){return u}}
+function brandLine(){const n='The GTM Lab';
+const x=CFG.brandUrl?'<a href="'+esc(CFG.brandUrl)+'" target="_blank" rel="noopener">'+n+'</a>':n;
+return 'Built by '+x}
+function track(p){try{history.pushState(null,'',p)}catch(e){}}
+function slug(s){return s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+$('fstar').href=CFG.repo;$('fbl').innerHTML=brandLine();
+
+let AC=null,osc=null,og=null;
+const soundOn=()=>localStorage.getItem('mk_sound')==='1';
+function ac(){if(!AC){const C=window.AudioContext||window.webkitAudioContext;if(C)AC=new C()}
+if(AC&&AC.state==='suspended')AC.resume();return AC}
+function toneStart(){if(!soundOn()||osc)return;const a=ac();if(!a)return;
+osc=a.createOscillator();og=a.createGain();osc.type='sine';osc.frequency.value=110;og.gain.value=0.0001;
+osc.connect(og);og.connect(a.destination);osc.start();og.gain.setTargetAtTime(0.035,a.currentTime,0.15)}
+function toneSet(p){if(osc&&AC)osc.frequency.setTargetAtTime(110+p*110,AC.currentTime,0.05)}
+function toneStop(){if(osc&&AC){og.gain.setTargetAtTime(0.0001,AC.currentTime,0.08);const o=osc;osc=null;setTimeout(()=>{try{o.stop()}catch(e){}},400)}}
+function chime(){if(!soundOn())return;const a=ac();if(!a)return;
+[523.25,783.99].forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=f;
+const t=a.currentTime+i*0.18;g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.06,t+0.05);
+g.gain.exponentialRampToValueAtTime(0.0001,t+1.6);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+1.7)})}
+function sndLabel(){const on=soundOn();$('snd').textContent=on?'Sound on':'Sound off';$('snd').setAttribute('aria-pressed',on)}
+$('snd').onclick=()=>{localStorage.setItem('mk_sound',soundOn()?'0':'1');sndLabel();if(soundOn()){ac();chime()}};
+sndLabel();
+
+function refresh(){document.querySelectorAll('.cap').forEach(e=>e.classList.toggle('done',opened.includes(+e.dataset.id)));
+let n=0;RESOURCES.forEach(c=>{if(opened.includes(c.id))n+=c.items.length;
+const p=document.querySelector('[data-p="'+c.id+'"]');if(p)p.style.width=opened.includes(c.id)?'100%':'0'});
+$('rt').textContent=n+' of '+TOTAL+' collected';$('rc').style.strokeDashoffset=138.2*(1-n/TOTAL);
+$('shb').style.display=opened.length>=RESOURCES.length?'inline-block':'none'}
+
+function pod(n){return '<svg viewBox="0 0 160 220"><ellipse cx="80" cy="212" rx="44" ry="5" fill="#000" opacity=".5"/><path d="M80 6C106 6 130 58 130 104L130 192Q130 206 116 206L44 206Q30 206 30 192L30 104C30 58 54 6 80 6Z" fill="url(#metal)"/><path d="M30 168L130 168L130 192Q130 206 116 206L44 206Q30 206 30 192Z" fill="url(#shield)"/><rect x="30" y="118" width="100" height="6" fill="#f0a35e" opacity=".85"/><line x1="30" y1="140" x2="130" y2="140" stroke="#000" opacity=".35"/><line x1="30" y1="168" x2="130" y2="168" stroke="#000" opacity=".5"/><circle cx="80" cy="82" r="21" fill="#2b3249" stroke="#aab0c2" stroke-width="3"/><circle class="wn" cx="80" cy="82" r="16"/><ellipse cx="73" cy="75" rx="6" ry="3.5" fill="#fff" opacity=".35" transform="rotate(-35 73 75)"/><g fill="#6c738a"><circle cx="40" cy="130" r="1.8"/><circle cx="60" cy="130" r="1.8"/><circle cx="80" cy="130" r="1.8"/><circle cx="100" cy="130" r="1.8"/><circle cx="120" cy="130" r="1.8"/></g><text x="80" y="158" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="13" fill="#1b2033" font-weight="500">'+n+'</text></svg>'}
+RESOURCES.forEach(c=>{const d=document.createElement('div');d.className='cap';d.dataset.id=c.id;d.tabIndex=0;d.setAttribute('role','button');
+d.innerHTML='<div class="pod">'+pod(String(c.id).padStart(2,'0'))+'</div><div class="mono">Capsule '+String(c.id).padStart(2,'0')+'</div><h3>'+esc(c.mission)+'</h3><p>'+esc(c.title)+'<br>'+c.items.length+' resources</p><div class="prog"><i data-p="'+c.id+'"></i></div>';
+d.onclick=()=>openCap(c);d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCap(c)}};$('grid').appendChild(d)});
+
+$('sq').oninput=e=>{const q=e.target.value.trim().toLowerCase(),sr=$('sr');
+if(!q){sr.innerHTML='';sr.style.display='none';$('grid').style.display='';return}
+const hits=[];RESOURCES.forEach(c=>c.items.forEach(it=>{if((it.name+' '+it.desc+' '+c.title).toLowerCase().includes(q))hits.push([c,it])}));
+$('grid').style.display='none';sr.style.display='flex';
+sr.innerHTML=hits.length?hits.map(h=>'<a class="card r" href="'+esc(ext(h[1].url))+'" target="_blank" rel="noopener"><b>'+esc(h[1].name)+'</b><small>'+esc(h[1].desc)+'</small><span class="tag">'+esc(h[0].mission)+'</span></a>').join(''):'<div class="mono">No matches</div>'};
+
+function shareText(){return 'I just opened every capsule in the SaaS Founder Resource Hub from The GTM Lab: '+TOTAL+' free resources for funding, investors, pitch decks and GTM.'}
+function showDone(){const x='https://twitter.com/intent/tweet?text='+enc(shareText())+'&url='+enc(CFG.siteUrl);
+const l='https://www.linkedin.com/sharing/share-offsite/?url='+enc(CFG.siteUrl);
+$('pbox').innerHTML='<h2>Mission complete</h2><p>All '+RESOURCES.length+' capsules are open. Thanks for flying with us.</p><div class="row"><a class="starbtn" target="_blank" rel="noopener" href="'+esc(CFG.repo)+'">&#9733; Star the repo</a><a class="starbtn ghost" target="_blank" rel="noopener" href="'+x+'">Share on X</a><a class="starbtn ghost" target="_blank" rel="noopener" href="'+l+'">Share on LinkedIn</a><button class="starbtn ghost" id="cp">Copy post</button></div><div class="bl">'+brandLine()+'</div><button class="pill" id="pc" style="margin-top:18px">Close</button>';
+$('pm').classList.add('on');
+$('cp').onclick=()=>{const t=shareText()+' '+CFG.siteUrl;if(navigator.clipboard)navigator.clipboard.writeText(t);$('cp').textContent='Copied'};
+$('pc').onclick=()=>$('pm').classList.remove('on')}
+$('shb').onclick=showDone;
+$('pm').onclick=e=>{if(e.target===$('pm'))$('pm').classList.remove('on')};
+
 function toast(){if(localStorage.getItem('mk_starprompt'))return;localStorage.setItem('mk_starprompt','1');const t=$('toast');
-t.innerHTML='You have opened '+opened.length+' capsules. If this is helping, <a class="starbtn" style="margin:0 0 0 8px" href="'+REPO+'" target="_blank" rel="noopener">★ Star the repo</a><button id="tx">Dismiss</button>';
-setTimeout(()=>t.classList.add('on'),1500);$('tx').onclick=()=>t.classList.remove('on');setTimeout(()=>t.classList.remove('on'),15000)}
-function reveal(c){$('seal').style.display='none';const l=$('list');l.innerHTML='';l.classList.add('on');
-c.items.forEach((it,i)=>{const e=document.createElement(it.url?'a':'div');e.className='card';if(it.url){e.href=it.url;e.target='_blank';e.rel='noopener'}
-e.style.animationDelay=(i*90)+'ms';e.innerHTML='<b>'+(it.star?'<span class="star">★ </span>':'')+esc(it.name)+'</b><small>'+esc(it.desc)+'</small>'+it.flags.map(f=>'<span class="tag">'+f+'</span>').join('');l.appendChild(e)});l.appendChild(starLine());
-if(!opened.includes(c.id)){opened.push(c.id);localStorage.setItem('mk_opened',JSON.stringify(opened));refresh();if(opened.length>=3)toast()}}
-function openCap(c){$('ov').classList.add('on');$('ovk').textContent='Capsule '+String(c.id).padStart(2,'0')+' · '+c.title;$('ovt').textContent=c.mission;
-const s=$('seal'),k=s.querySelector('.knob'),f=s.querySelector('.fill'),l=$('list');l.classList.remove('on');l.innerHTML='';
-if(opened.includes(c.id)){reveal(c);return}
-s.style.display='block';k.style.left='8px';f.style.width='0';let drag=false,x0=0;
-const max=()=>s.clientWidth-56;
-k.onpointerdown=e=>{drag=true;x0=e.clientX;k.setPointerCapture(e.pointerId)};
-k.onpointermove=e=>{if(!drag)return;const x=Math.max(0,Math.min(max(),e.clientX-x0));k.style.left=(8+x)+'px';f.style.width=(x+56)+'px'};
-k.onpointerup=e=>{drag=false;if(parseFloat(k.style.left)-8>max()*.85)reveal(c);else{k.style.left='8px';f.style.width='0'}};
-s.onclick=e=>{if(e.target===s||e.target===f)reveal(c)}}
-$('cl').onclick=()=>$('ov').classList.remove('on');document.onkeydown=e=>{if(e.key==='Escape')$('ov').classList.remove('on')};
+let h='You have opened '+opened.length+' capsules. If this is helping:<br><a class="starbtn" href="'+esc(CFG.repo)+'" target="_blank" rel="noopener">&#9733; Star the repo</a>';
+if(CFG.emailUrl)h+='<br><a class="starbtn ghost" href="'+esc(CFG.emailUrl)+'" target="_blank" rel="noopener">Get new resources by email</a>';
+h+='<button class="x" id="tx">Dismiss</button>';t.innerHTML=h;
+setTimeout(()=>t.classList.add('on'),1500);$('tx').onclick=()=>t.classList.remove('on');setTimeout(()=>t.classList.remove('on'),30000)}
+
+function starLine(){const d=document.createElement('div');d.className='starline';
+d.innerHTML='Found this useful? A star helps other founders find it.<br><a class="starbtn" href="'+esc(CFG.repo)+'" target="_blank" rel="noopener">&#9733; Star on GitHub</a><div class="bl">'+brandLine()+'</div>';return d}
+function reveal(c){$('hatch').style.display='none';curCap=null;const l=$('list');l.innerHTML='';l.classList.add('on');
+c.items.forEach((it,i)=>{const e=document.createElement(it.url?'a':'div');e.className='card';
+if(it.url){e.href=ext(it.url);e.target='_blank';e.rel='noopener'}
+e.style.animationDelay=(i*90)+'ms';
+e.innerHTML='<b>'+(it.star?'<span class="star">&#9733; </span>':'')+esc(it.name)+'</b><small>'+esc(it.desc)+'</small>'+it.flags.map(f=>'<span class="tag">'+esc(f)+'</span>').join('');l.appendChild(e)});
+l.appendChild(starLine());
+if(!opened.includes(c.id)){opened.push(c.id);localStorage.setItem('mk_opened',JSON.stringify(opened));refresh();
+if(opened.length>=3)toast();
+if(opened.length>=RESOURCES.length&&!localStorage.getItem('mk_done')){localStorage.setItem('mk_done','1');setTimeout(showDone,3000)}}}
+
+let P=0,holding=false,last=0,curCap=null,raf=0;
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function setP(p){P=p;$('wheel').style.transform='rotate('+(p*270)+'deg)';$('pr').style.strokeDashoffset=502.65*(1-p)}
+function tick(t){if(!curCap)return;const dt=t-last;last=t;
+P=Math.max(0,Math.min(1,P+(holding?dt/1000:-dt/700)));setP(P);toneSet(P);
+if(P>=1){holding=false;toneStop();chime();const c=curCap;curCap=null;$('hatch').classList.add('opening');setTimeout(()=>reveal(c),900);return}
+if(holding||P>0)raf=requestAnimationFrame(tick);else toneStop()}
+function hs(){if(!curCap)return;if(RM){const c=curCap;curCap=null;chime();reveal(c);return}
+holding=true;toneStart();last=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(tick)}
+function he(){holding=false;if(P<1)toneStop()}
+const hz=$('hatch');
+hz.addEventListener('pointerdown',e=>{e.preventDefault();hs()});
+['pointerup','pointerleave','pointercancel'].forEach(ev=>hz.addEventListener(ev,he));
+hz.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();hs()}});
+hz.addEventListener('keyup',he);
+function openCap(c){$('ov').classList.add('on');track('/capsule/'+slug(c.title));
+$('ovk').textContent='Capsule '+String(c.id).padStart(2,'0')+' - '+c.title;$('ovt').textContent=c.mission;
+const l=$('list');l.classList.remove('on');l.innerHTML='';hz.classList.remove('opening');setP(0);holding=false;
+if(opened.includes(c.id)){curCap=null;hz.style.display='none';reveal(c);return}
+hz.style.display='';curCap=c}
+function closeOv(){curCap=null;holding=false;toneStop();$('ov').classList.remove('on');track('/')}
+$('cl').onclick=closeOv;
+document.onkeydown=e=>{if(e.key==='Escape'){$('pm').classList.remove('on');if($('ov').classList.contains('on'))closeOv()}};
 refresh();
 const cv=$('stars'),g=cv.getContext('2d');let S=[];
 function rs(){cv.width=innerWidth;cv.height=innerHeight;S=Array.from({length:90},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:Math.random()*1.2+.2,v:Math.random()*.08+.02}))}
