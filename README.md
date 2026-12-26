@@ -1,6 +1,8 @@
 # SaaS Founder & Sales Leader Resource Hub
 [Download CSV](resources.csv)
 
+> ⭐ If this saved you time, [star the repo](https://github.com/TheGTMLab/saas-founder-resources)!
+
 
 ## Funding & Grants
 
@@ -16,8 +18,8 @@
 - [Techstars](https://www.techstars.com) - Pre-seed investment + mentorship
 - [Top 78 SaaS Accelerators & Incubators](https://www.failory.com/startups/saas-accelerators-incubators) - SaaS-specific list
 - [Top 30 US Accelerators (Appwrite)](https://appwrite.io/blog/post/top-startup-accelerators-usa) - Includes Forum Ventures (B2B SaaS only)
-- [SaaStr](https://www.saastr.com) - SaaS community, events, playbooks (unchecked)
-- [Indie Hackers](https://www.indiehackers.com) - Founder community (unchecked)
+- [SaaStr](https://www.saastr.com) - SaaS community, events, playbooks
+- [Indie Hackers](https://www.indiehackers.com) - Founder community
 
 ## Investors
 
@@ -36,9 +38,9 @@
 - [YC SAFE (official forms)](https://www.ycombinator.com/safe) - Post-money SAFE variants and user guide
 - [YC Documents](https://www.ycombinator.com/documents) - Source of official forms
 - [OpenAgreements - YC Post-Money SAFE](https://openagreements.org/templates/yc-safe-valuation-cap) - Free DOCX template
-- [NVCA Model Legal Documents](https://nvca.org/model-legal-documents/) - Term sheet & financing docs (unchecked)
-- [Cooley GO](https://www.cooleygo.com) - Free startup legal/fundraising guides (unchecked)
-- [Foundersuite](https://www.foundersuite.com) - Investor CRM and fundraising tools (unchecked)
+- [NVCA Model Legal Documents](https://nvca.org/model-legal-documents/) - Term sheet & financing docs
+- [Cooley GO](https://www.cooleygo.com) - Free startup legal/fundraising guides
+- [Foundersuite](https://www.foundersuite.com) - Investor CRM and fundraising tools
 
 ## Cap Table & Valuation
 
@@ -47,8 +49,8 @@
 - [RevenueBug tools](https://revenuebug.com/tools) - Valuation range, MRR/ARR, runway
 - [foundercalc.app](https://foundercalc.app/) - 48 free calculators
 - [FounderCalc (foundercalc.dev)](https://foundercalc.dev/tools/) - 105 tools incl. burn by department
-- [Carta (cap tables)](https://carta.com) - Cap table management (unchecked)
-- [Pulley (cap tables)](https://pulley.com) - Cap table management (unchecked)
+- [Carta (cap tables)](https://carta.com) - Cap table management
+- [Pulley (cap tables)](https://pulley.com) - Cap table management
 
 ## Pitch Decks
 
@@ -66,7 +68,7 @@
 - [LemCoach sales tools](https://lemcoach.com/tools) - Commission, quota, capacity, CAC
 - [Anvil CRM free tools](https://anvilcrm.com/tools) - Quota, capacity, ramp, CAC payback, LTV
 - [Optimetrics Hub](https://optimetricshub.com/) - LTV:CAC, quick ratio, MRR/ARR, runway
-- [Lenny's Newsletter](https://www.lennysnewsletter.com) - Growth/GTM essays (unchecked)
+- [Lenny's Newsletter](https://www.lennysnewsletter.com) - Growth/GTM essays
 
 ## Lead Gen & ICP
 
@@ -86,3 +88,6 @@
 - [What is lead scoring (Ortto)](https://ortto.com/learn/what-is-lead-scoring/) - Fit vs intent, decay, handoff
 - [Lead scoring for B2B SaaS](https://saas-marketing.net/guides/lead-scoring-model-saas/) - Weights from win rates, backtesting
 - [Lead scoring in HubSpot (RevPartners)](https://blog.revpartners.io/en/revops-articles/saas-lead-scoring) - HubSpot setup
+
+---
+Found this useful? [⭐ Star the repo](https://github.com/TheGTMLab/saas-founder-resources) so other founders can find it.
